@@ -1,0 +1,12 @@
+Dynamic World LULC Legend
+=========================
+
+0 - Water (#419BDF)
+1 - Trees (#397D49)
+2 - Grass (#88B053)
+3 - Flooded Vegetation (#7A87C6)
+4 - Crops (#E49635)
+5 - Shrub & Scrub (#DFDFC2)
+6 - Built Area (#C4281B)
+7 - Bare Ground (#A59B8F)
+8 - Snow & Ice (#B39FE1)

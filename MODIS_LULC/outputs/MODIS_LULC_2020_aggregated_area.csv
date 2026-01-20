@@ -1,0 +1,8 @@
+value,label,area_ha,color
+1,Forest,1638.5538578125,#1b7837
+2,Shrubland,49.653121875,#d9f0a3
+3,Savanna/Woodland,34297.43532472421,#b8e186
+4,Grassland/Herbaceous,143664.9476486577,#ffffbf
+5,Wetland,99.307809375,#80cdc1
+6,Cropland,273.1044140625,#dfc27d
+7,Urban/Built-up,22765.929490625,#a6611a
